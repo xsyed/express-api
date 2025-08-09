@@ -1,0 +1,40 @@
+{
+  "name": "express-api",
+  "version": "1.0.0",
+  "description": "A RESTful API built with Node.js and Express",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --detectOpenHandles",
+    "lint": "eslint src/**/*.js",
+    "docker-dev:build": "docker-compose -f docker-compose.dev.yml up --build -d",
+    "docker-dev:up": "docker-compose -f docker-compose.dev.yml up -d",
+    "docker-dev:restart": "docker-compose -f docker-compose.dev.yml restart api"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "rest",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "17.2.1",
+    "express": "5.1.0",
+    "helmet": "8.1.0",
+    "morgan": "1.10.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.33.0",
+    "eslint": "9.33.0",
+    "eslint-config-google": "0.14.0",
+    "globals": "16.3.0",
+    "jest": "30.0.5",
+    "nodemon": "3.1.10",
+    "supertest": "7.1.4"
+  }
+}
